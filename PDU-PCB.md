@@ -29,4 +29,4 @@ The Power Distribution (PDU) PCB provides an interface between the Raspberry Pi 
 * The J2 silkscreen is on the top, but it should be installed on the bottom.
 * Do not populate J1, J3, J4, J5, J6. Wires are soldered in these holes later.
 
-The PCB for this board can be purchased from [OSHPark](https://oshpark.com/shared_projects/3Y6FiWnK)
+The PCB for this board can be purchased from [OSHPark](https://oshpark.com/shared_projects/3Y6FiWnK) or you can take the [design files](https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V1.zip) and find your own way to produce the PCB.
