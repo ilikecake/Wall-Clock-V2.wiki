@@ -1,6 +1,7 @@
 This is a list of all the parts needed to make this project. Many of the smaller parts can be purchased from alternate suppliers. The links provided are one possible source for these parts.
 
 # Commercial Hardware
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1270-04.jpg" height="100"> |
 # Custom PCBs
 # Fasteners and misc hardware
 Various fasteners are needed to put this project together.
