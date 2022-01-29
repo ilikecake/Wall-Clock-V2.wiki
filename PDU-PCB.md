@@ -1,11 +1,11 @@
 The Power Distribution (PDU) PCB provides an interface between the Raspberry Pi and the various sensors and power supply of the clock. It handles level translation and filtering so that the signals are at the right levels and the power supply remains stable. The PDU is intended to have wires soldered between it and the various components of the device. The PCB has a female connector that attaches to the Raspberry Pi GPIO header.
 <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU Installed.JPG" height="300">
 
-A schematic of the PCB:
+## Schematic:
 
 <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V1 Schematic.JPG" height="500">
 
-Bill of materials for the PCB
+## Bill of materials
 | Name | Value | Size | Manufacturer | Part Number |
 | --- | --- | --- | --- | --- |
 | C1 | .1uF | 603 | Samsung Electro-Mechanics | [CL10B104KB8NNWC](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10B104KB8NNWC/3887593) |
@@ -20,12 +20,12 @@ Bill of materials for the PCB
 | R1 | 300R | 603 | Stackpole Electronics Inc | [RMCF0603JT300R](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603JT300R/1712236) |
 | R2 | 0R | 1206 | Stackpole Electronics Inc | [RMCF1206ZG0R00](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF1206ZG0R00/1756903) |
 
-The locations of the components can be seen in the below:
+## Board Layout
 | Top | Bottom |
 | --- | --- |
 | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V1 Top.JPG" height="300"> | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V1 Bottom.JPG" height="300"> |
 
-Note:
+## Notes
 * The J2 silkscreen is on the top, but it should be installed on the bottom.
 * Do not populate J1, J3, J4, J5, J6.
 
