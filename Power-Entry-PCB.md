@@ -1,0 +1,1 @@
+This PCB is a simple part that adapts a USB type C socket to a set of holes for wires. It also contains two termination resistors of 5.1K to ground to signal that it is a USB downstream device.
