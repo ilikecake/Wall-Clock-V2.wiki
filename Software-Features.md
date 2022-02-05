@@ -10,7 +10,9 @@ The sensors are polled once per minute. The measured values are reported to the 
 * Humidity: Room humidity measured from the BME280 sensor
 * Light Level: Light level in the room measured from the VEML7700 sensor.
 * CPU temperature: Temperature of the Raspberry Pi CPU core. The CPU has a built in temperature sensor.
-* AC Power Detect: Indicates the presence of power on the 5V line from the power entry. False on this topic indicates the device is on battery power. 
+* AC Power Detect: Indicates the presence of power on the 5V line from the power entry. False on this topic indicates the device is on battery power.
+
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/home-assistant-report.JPG" height="200">
 
 ## Update RGB LED
 The device listens for messages on a MQTT topic (default: `home/status/`) and sets the RGB LED color and brightness based on these messages. The intent of this LED is to allow Home Assistant to report things to people that view the various devices. The LED is updated at the tick rate of the main loop (default: 1/sec).
