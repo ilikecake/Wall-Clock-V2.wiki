@@ -12,4 +12,5 @@
   * [[Software setup|Software setup]]
   * [[Optional setup|Optional setup]]
 * Usage
+  * [[Hardware Features|Hardware Features]]
   * [[Software Features|Software Features]]
