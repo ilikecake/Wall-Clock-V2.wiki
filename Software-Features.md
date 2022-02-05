@@ -22,7 +22,7 @@ The device listens for messages on a MQTT topic (default: `home/status/`) and se
 ## Monitor power status
 The software monitors the status of the incoming power and battery. The status of these are polled at the tick rate of the main loop (default: 1/sec). The status of the incoming power (from the USB port) is reported to the MQTT server. the LBO (low battery indicator) from the Powerboost is monitored, and after a certain number of consecutive readings (default is 10), the device performs a shutdown. If the device is shutdown in this manner, it may require the power switch to be toggled before it will restart. This feature needs to be tested more, but appears to work.
 
-## Catch I2C errors and automatically retry
+## Catch I2C errors and retry
 On my test device, I saw an occasional error when communicating on the I2C bus to the display. The software gracefully handles these occasional errors by reporting the error and retrying the I2C transaction. It will retry the transaction 10 times. If it fails after 10 retrys, it will blank the display and exit. To view the log for the device use `journalctl -u wallclock.service -b` Errors are reported in the following format.
 ```
 Feb 05 12:31:00 WallClock2 python3[480]: I2C Error #0 in UpdateDisplay
