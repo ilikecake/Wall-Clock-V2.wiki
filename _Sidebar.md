@@ -10,5 +10,5 @@
 * [[Software Install|Software Install]]
   * RPi Setup and dependencies
   * Software setup
-  * Optional setup
+  * [[Optional setup|Optional setup]]
 * Usage
