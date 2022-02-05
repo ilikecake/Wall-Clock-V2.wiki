@@ -12,6 +12,7 @@ This is a list of all the parts needed to make this project. Many of the smaller
 | [Breadboard-friendly NeoPixel](https://www.adafruit.com/product/1312) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1312-01.jpg" height="100"> |
 
 # Custom PCBs
+Two custom PCBs are required for this project. These PCBs will require a bit of simple SMT soldering to assemble. The links below will let you purchase the PCBs from OSHPark. If you want to go to a different supplier for these, links to the design files can be found on the assembly pages.
 | Part | Description |
 | --- | --- |
 | [Power Distribution PCB](https://oshpark.com/shared_projects/3Y6FiWnK) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/PDU-PCB.JPG" height="100"> |
