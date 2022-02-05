@@ -22,6 +22,8 @@ I recommend doing the software setup before installing the RPi in the case. You 
    - Light sensor: `sudo pip3 install adafruit-circuitpython-veml7700`
    - Neopixel: `sudo pip3 install rpi_ws281x adafruit-circuitpython-neopixel`
    - [PAHO](https://pypi.org/project/paho-mqtt/) for MQTT functionality: `sudo pip3 install paho-mqtt`
+   
+   Note the `sudo` at the beginning of all of these commands. This installs these dependencies for root. The Neopixel library requires root access, so the script and dependencies need to be run from the root user.
 6. Set up Samba (only needed if you want an easy way to view/change the software)
    - Open the config file: `sudo nano /etc/samba/smb.conf` Add the following to the end of the config file to define a share:
      ```
