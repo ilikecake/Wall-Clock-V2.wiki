@@ -2,7 +2,8 @@
 * [[Overview|home]]
 * Hardware Assembly
   * [[3D Printing|3D Printing]]
-  * PCBs
+  * [[Power Distribution PCB|PDU PCB]]
+  * [[Power Entry PCB|Power Entry PCB]]
   * Window
   * Wiring and Assembly
 * Software Install
