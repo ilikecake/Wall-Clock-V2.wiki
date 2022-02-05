@@ -10,6 +10,7 @@ This is a list of all the parts needed to make this project. Many of the smaller
 | [VEML7700 Light Sensor](https://www.adafruit.com/product/4162) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/4162-03.jpg" height="100"> |
 | [BME280 Temperature/Pressure/Humidity Sensor](https://www.sparkfun.com/products/13676) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/13676-01.jpg" height="100"> |
 | [Breadboard-friendly NeoPixel](https://www.adafruit.com/product/1312) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1312-01.jpg" height="100"> |
+| [Power Supply](https://www.adafruit.com/product/1994)<br>The linked part is one of many options. You want at least 2A current capability, and if the power supply has a built in cable, a USB type C connector on the end | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1994-01.jpg" height="100"> |
 
 # Custom PCBs
 Two custom PCBs are required for this project. These PCBs will require a bit of simple SMT soldering to assemble. The links below will let you purchase the PCBs from OSHPark. If you want to go to a different supplier for these, links to the design files can be found on the assembly pages.
