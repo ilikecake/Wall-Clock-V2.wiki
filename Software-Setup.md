@@ -12,3 +12,5 @@ You can perform the below steps after the device is assembled, or before assembl
 8. Enable the service:
    - To turn on the service now: `sudo systemctl start wallclock.service`
    - To enable the service to start on boot: `sudo systemctl enable wallclock.service`
+   
+   You can use the start command to test the function of the device. When you are happy with it, use the enable command to make the service start on boot.
