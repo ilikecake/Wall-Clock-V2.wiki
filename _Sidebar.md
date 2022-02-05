@@ -7,5 +7,5 @@
   * [[Power Entry PCB|Power Entry PCB]]
   * [[Window|Window]]
   * [[Wiring and Assembly|Wiring and Assembly]]
-* Software Install
+* [[Software Install|Software Install]]
 * Usage
