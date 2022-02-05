@@ -15,6 +15,10 @@ The sensors are polled once per minute. The measured values are reported to the 
 ## Update RGB LED
 The device listens for messages on a MQTT topic (default: `home/status/`) and sets the RGB LED color and brightness based on these messages. The intent of this LED is to allow Home Assistant to report things to people that view the various devices. The LED is updated at the tick rate of the main loop (default: 1/sec).
 
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/status-led-software.JPG" height="200">  <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/status-led-hardware.JPG" height="200">
+
+(My camera does not take good pictures of the LED, the color is much more noticeable in person.)
+
 ## Monitor power status
 The software monitors the status of the incoming power and battery. The status of these are polled at the tick rate of the main loop (default: 1/sec). The status of the incoming power (from the USB port) is reported to the MQTT server. the LBO (low battery indicator) from the Powerboost is monitored, and after a certain number of consecutive readings (default is 10), the device performs a shutdown. If the device is shutdown in this manner, it may require the power switch to be toggled before it will restart. This feature needs to be tested more, but appears to work.
 
