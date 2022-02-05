@@ -8,4 +8,7 @@
   * [[Window|Window]]
   * [[Wiring and Assembly|Wiring and Assembly]]
 * [[Software Install|Software Install]]
+  * RPi Setup and dependencies
+  * Software setup
+  * Optional setup
 * Usage
