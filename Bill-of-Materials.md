@@ -1,6 +1,16 @@
 This is a list of all the parts needed to make this project. Many of the smaller parts can be purchased from alternate suppliers. The links provided are one possible source for these parts.
 
 # Commercial Hardware
+| Part | Description |
+| --- | --- |
+| [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)<br>Available from multiple places. You want the version without the GPIO header. | img |
+| [Adafruit 1.2" 4-Digit 7-Segment Display w/I2C Backpack](https://www.adafruit.com/product/1270) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1270-04.jpg" height="100"> |
+| [PowerBoost 1000 Charger](https://www.adafruit.com/product/2465) | img |
+| [Lithium Ion Polymer Battery, 1200mAh](https://www.adafruit.com/product/258) | img |
+| [VEML7700 Light Sensor](https://www.adafruit.com/product/4162) | img |
+| [BME280 Temperature/Pressure/Humidity Sensor](https://www.sparkfun.com/products/13676) | img |
+| [Breadboard-friendly NeoPixel](https://www.adafruit.com/product/1312) | img |
+
 <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1270-04.jpg" height="100"> |
 # Custom PCBs
 # Fasteners and misc hardware
