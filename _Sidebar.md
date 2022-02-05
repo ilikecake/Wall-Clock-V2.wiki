@@ -14,3 +14,4 @@
 * Usage
   * [[Hardware Features|Hardware Features]]
   * [[Software Features|Software Features]]
+  * [[Home Assistant Setup|Home Assistant Setup]]
