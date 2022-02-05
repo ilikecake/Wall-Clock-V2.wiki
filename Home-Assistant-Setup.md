@@ -10,7 +10,11 @@ The home assistant devs change the UI very often, so the exact steps to do this 
 * Choose a port, username, and password. You will need to enter these settings into the .ini file of this software to get the server and client to talk to each other.
 
 ## Set up the MQTT topics
-You will want to add the following to the various sections of the `configuration.yaml` file. If these sections do not exist in the file, you can create them. If they exisit, just add the stuff after the header to that section.
+You will want to add the following to the various sections of the `configuration.yaml` file. If these sections do not exist in the file, you can create them. If they exisit, just add the stuff after the header to that section. The .yaml file is white space sensitive, so make sure you have the same number of blank spaces on each line or things won't work.
+
+You can change the 'name' entries to whatever you want. More descriptive names than what I show might be nice, for example "Living Room Clock" or something. Up to you.
+
+The topic settings need to match what you chose in the .ini file of this device.
 
 ### Sensors
 Setup for the analog sensors on the device.
