@@ -3,16 +3,20 @@ This is a list of all the parts needed to make this project. Many of the smaller
 # Commercial Hardware
 | Part | Description |
 | --- | --- |
-| [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)<br>Available from multiple places. You want the version without the GPIO header. | img |
+| [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)<br>Available from multiple places. You want the version without the GPIO header. | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/RPi.jpg" height="100"> |
 | [Adafruit 1.2" 4-Digit 7-Segment Display w/I2C Backpack](https://www.adafruit.com/product/1270) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1270-04.jpg" height="100"> |
-| [PowerBoost 1000 Charger](https://www.adafruit.com/product/2465) | img |
-| [Lithium Ion Polymer Battery, 1200mAh](https://www.adafruit.com/product/258) | img |
-| [VEML7700 Light Sensor](https://www.adafruit.com/product/4162) | img |
-| [BME280 Temperature/Pressure/Humidity Sensor](https://www.sparkfun.com/products/13676) | img |
-| [Breadboard-friendly NeoPixel](https://www.adafruit.com/product/1312) | img |
+| [PowerBoost 1000 Charger](https://www.adafruit.com/product/2465) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/2465-08.jpg" height="100"> |
+| [Lithium Ion Polymer Battery, 1200mAh](https://www.adafruit.com/product/258) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/258-01.jpg" height="100"> |
+| [VEML7700 Light Sensor](https://www.adafruit.com/product/4162) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/4162-03.jpg" height="100"> |
+| [BME280 Temperature/Pressure/Humidity Sensor](https://www.sparkfun.com/products/13676) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/13676-01.jpg" height="100"> |
+| [Breadboard-friendly NeoPixel](https://www.adafruit.com/product/1312) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1312-01.jpg" height="100"> |
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/1270-04.jpg" height="100"> |
 # Custom PCBs
+| Part | Description |
+| --- | --- |
+| [Power Distribution PCB](https://oshpark.com/shared_projects/3Y6FiWnK) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/PDU-PCB.JPG" height="100"> |
+| [Power Entry PCB](https://oshpark.com/shared_projects/DeTFANqL) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/pwr-entry-pcb.JPG" height="100"> |
+
 # Fasteners and misc hardware
 Various fasteners are needed to put this project together.
 | Part | Quantity | Location |
