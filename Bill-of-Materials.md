@@ -34,6 +34,7 @@ Various fasteners are needed to put this project together.
 | [#0-80 SHCS, .5” Length](https://www.mcmaster.com/92196A070/) | 4 | Midframe |
 | [#0 Washer](https://www.mcmaster.com/90107A001/) | 4 | Midframe |
 | [#0-80 Nut](https://www.mcmaster.com/91841A115/) | 4 | Midframe |
+| [Spacer for PDU](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/971110154/9488627) | 1 | PDU to case |
 | [Plastic for Window, .125" thick](https://www.mcmaster.com/8505K721-8505K111/) | 1 | Window, Cut to 1.625"x4.36" |
 
 # Electronic Parts
