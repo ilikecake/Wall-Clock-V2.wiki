@@ -29,4 +29,6 @@ On my test device, I saw an occasional error when communicating on the I2C bus t
 ```
 Feb 05 12:31:00 WallClock2 python3[480]: I2C Error #0 in UpdateDisplay
 ```
-Error # will increment for subsequent errors. On my test device, I saw an I2C error roughly once per hour. I need to do more trouble shooting on the device to figure out why it has these errors, but this workaround seems to keep the device running.
+Error # will increment for subsequent errors. On my test device, I saw an I2C error roughly once per hour. I need to do more trouble shooting on the device to figure out why it has these errors, but this workaround seems to keep the device running. 
+
+Update: I found the problem with the I2C communication. It was a level translation problem between the Pi and the display. The new version of the PDU (V2.1) contains the correct level translation hardware to fix this problem.
