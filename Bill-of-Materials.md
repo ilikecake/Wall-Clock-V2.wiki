@@ -47,3 +47,4 @@ Various electronic parts are required for the PCBs and the case. Many of these p
 | Power Switch               | E-Switch                      | [EG120](https://www.digikey.com/en/products/detail/e-switch/EG1201/101720)                                      | 1        | Case            |
 | Resistor, 5.1K, Size 603   | Stackpole Electronics Inc     | [RMCF0603FT5K10](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT5K10/1760908)   | 2        | Power Entry PCB |
 | USB Connector              | CUI Devices                   | [UJC-VP-3-SMT-TR](https://www.digikey.com/en/products/detail/cui-devices/UJC-VP-3-SMT-TR/14310511?s=)           | 1        | Power Entry PCB |
+| I2C Wires              | Adafruit                   | [4401](https://www.adafruit.com/product/4401)           | 2        | Case |
