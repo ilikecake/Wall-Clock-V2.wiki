@@ -3,7 +3,7 @@ The Power Distribution (PDU) PCB provides an interface between the Raspberry Pi 
 
 ## Schematic:
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V1 Schematic.JPG" height="500">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V2 Schematic.JPG" height="500">
 
 ## Bill of materials
 | Name | Value | Size | Manufacturer | Part Number |
@@ -23,7 +23,7 @@ The Power Distribution (PDU) PCB provides an interface between the Raspberry Pi 
 ## Board Layout
 | Top | Bottom |
 | --- | --- |
-| <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V1 Top.JPG" height="300"> | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V1 Bottom.JPG" height="300"> |
+| <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V2 Top.JPG" height="300"> | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU V2 Bottom.JPG" height="300"> |
 
 ## Notes
 * The J2 silkscreen is on the top, but it should be installed on the bottom.
