@@ -7,7 +7,7 @@ The case is designed to be 3D printed. It consists of five parts, you will need 
 | Neopixel Holder | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/Case/images/Neopixel Holder.JPG" height="100"> |
 | Battery Cover | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/Case/images/Battery Cover.JPG" height="100"> |
 
-Files to print are located [here](https://github.com/ilikecake/Wall-Clock-V2/blob/main/Case/STL%20Files.zip), or uploaded to Thingiverse.
+Files to print are located [here](https://github.com/ilikecake/Wall-Clock-V2/blob/main/Case/STL%20Files.zip), or uploaded to [Thingiverse](https://www.thingiverse.com/thing:5222573).
 
 Print settings largely don't matter. I printed these parts in PLA at .2mm layer height. Print orientation should be as shown below.
 
