@@ -16,8 +16,8 @@ This is a list of all the parts needed to make this project. Many of the smaller
 Two custom PCBs are required for this project. These PCBs will require a bit of simple SMT soldering to assemble. The links below will let you purchase the PCBs from OSHPark. If you want to go to a different supplier for these, links to the design files can be found on the assembly pages.
 | Part | Description |
 | --- | --- |
-| [Power Distribution PCB](https://oshpark.com/shared_projects/3Y6FiWnK) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/PDU-PCB.JPG" height="100"> |
-| [Power Entry PCB](https://oshpark.com/shared_projects/OUUYfNKm) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/pwr-entry-pcb.JPG" height="100"> |
+| [Power Distribution PCB](https://oshpark.com/shared_projects/OUUYfNKm) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/PDU-PCB.JPG" height="100"> |
+| [Power Entry PCB](https://oshpark.com/shared_projects/DeTFANqL) | <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/pwr-entry-pcb.JPG" height="100"> |
 
 # Fasteners and misc hardware
 Various fasteners are needed to put this project together.
