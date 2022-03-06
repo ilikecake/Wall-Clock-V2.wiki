@@ -24,7 +24,7 @@ I recommend doing the software setup before installing the RPi in the case. You 
    - [PAHO](https://pypi.org/project/paho-mqtt/) for MQTT functionality: `sudo pip3 install paho-mqtt`
    
    Note the `sudo` at the beginning of all of these commands. This installs these dependencies for root. The Neopixel library requires root access, so the script and dependencies need to be run from the root user.
-6. Set up Samba (only needed if you want an easy way to view/change the software)
+6. Set up Samba (only needed if you want an easy way to view/change the software over a network share)
    - Open the config file: `sudo nano /etc/samba/smb.conf` Add the following to the end of the config file to define a share:
      ```
      [share]
@@ -39,3 +39,4 @@ I recommend doing the software setup before installing the RPi in the case. You 
    - Save and close the config file.
    - Add a Samba user: `sudo smbpasswd -a pi` chose a password that you will use to log in over Samba.
    - Restart the service to get everything to take effect: `sudo systemctl restart smbd`
+   - You can now login over the network using username 'pi' and the password you just set.
