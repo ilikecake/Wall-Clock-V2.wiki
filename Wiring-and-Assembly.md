@@ -19,7 +19,7 @@ Solder the 2x6 pin male header to the Raspberry Pi as shown. The header goes on 
 
 <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/RPi-Install.JPG" height="300">
 
-In this step you will also want to prepare the SD card and verify that the RPi will boot. Details on this can be found here.
+In this step you will also want to prepare the SD card and verify that the RPi will boot. Details on this can be found in the software section of this guide.
 
 ### Step 2. Install the window into the case
 Starting with the case front sitting on the table, set the plastic window into the case. Make sure the plastic is clean and that any protective films are removed at this step.
@@ -34,7 +34,7 @@ Install the BME280 and VEML7700 sensors in the left side of the case as shown us
 <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-sensors.JPG" height="200">
 
 ### Step 4. Install the RGB LED
-Install the lightpipe by pushing it in from the outside of the case. The lightpipe is held in place by friction, and should a tight fit.
+Install the lightpipe by pushing it in from the outside of the case. The lightpipe is held in place by friction, and should be a tight fit.
 
 <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-lightpipe.JPG" height="200">
 
