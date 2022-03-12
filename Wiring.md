@@ -1,4 +1,4 @@
-On this page I will give information on how to wire the clock and how to assemble the parts. Don't treat this as a step-by-step guide, but more like an overview of the assembly process. You will want to partially assemble the device as you do the wiring in order to get the wire lengths right.
+On this page I will give information on how to wire the clock. I give approximate wire lengths, but you will want to partially assemble the device as you do the wiring in order to get the wire lengths right.
 
 ## Wiring Overview
 A wiring diagram is shown below.
