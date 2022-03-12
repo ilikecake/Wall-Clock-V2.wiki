@@ -14,21 +14,21 @@ Solder wires to the PowerBoost to attach it to the power inlet, switch, and JST 
 * Switch: 4"
 * JST PH Outlet: 6"
 
-[<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Powerboost_Wiring_1.JPG" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Powerboost_Wiring_1.JPG) [<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Powerboost_Wiring_2.JPG" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Powerboost_Wiring_2.JPG)
+[<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_powerboost_1.jpg" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_powerboost_1.JPGjpg) [<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_powerboost_2.jpg" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_powerboost_2.jpg)
 
 ## Display Wiring
 Cut one of the four wire JST SH (the smaller connector) cables and solder it to the LED display. Approximate length is 3". Note, you will want to solder the 5V wire to both the V_IO and 5V holes on the display PCB.
 
-[<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Display_wiring_1.JPG" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Display_wiring_1.JPG) [<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Display_wiring_2.JPG" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Display_wiring_2.JPG)
+[<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_display_1.jpg" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_display_1.JPGjpg) [<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_display_2.jpg" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_display_2.jpg)
 
 ## Sensor Wiring
 Wire the sensors together and to the JST SH cable. You can use both 3.3V and GND holes on the BME280 PCB to make the wiring easier. I strongly suggest you set the devices into place when wiring them together, the wires between the two sensors can be very short. The length of wire from the BME280 to the connector should be about 5.5".
 
-[<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Sensor_wiring_1.JPG" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Sensor_wiring_1.JPG) [<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Sensor_wiring_2.JPG" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/Sensor_wiring_2.JPG)
+[<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_sensor_1.jpg" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_sensor_1.jpg) [<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_sensor_2.jpg" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_sensor_2.jpg)
 
 ## PDU Wiring
 Solder the Neopixel and the large capacitor to the PDU PCB using short lengths of wire. Wire lengths should be approximately
 * Capacitor: 1.5"
 * Neopixel: 3.5"
 
-[<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/PDU_Wiring_1.JPG" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/PDU_Wiring_1.JPG) [<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/PDU_Wiring_2.JPG" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/PDU_Wiring_2.JPG)
+[<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_PDU_1.jpg" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_PDU_1.jpg) [<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_PDU_2.jpg" height="300">](https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/wiring_PDU_2.jpg)
