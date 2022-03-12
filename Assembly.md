@@ -3,14 +3,14 @@ Once you have the various parts wired together, you are ready to do the final as
 ### Step 1. Prepare Raspberry Pi
 Solder the 2x6 pin male header to the Raspberry Pi as shown. The header goes on the GPIO header side closest to the SD card. This provides access to the 5V and 3.3V power, I2C and several GPIO lines.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/RPi-Install.JPG" height="300">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_RPi_header.jpg" height="300">
 
 In this step you will also want to prepare the SD card and verify that the RPi will boot. Details on this can be found in the software section of this guide.
 
 ### Step 2. Install the window into the case
 Starting with the case front sitting on the table, set the plastic window into the case. Make sure the plastic is clean and that any protective films are removed at this step.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-window.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_window.jpg" height="200">
 
 Make sure the window sits flat on the lip of the case. If it is too large, shave down the edges until it fits.
 
@@ -22,11 +22,11 @@ Install the BME280 and VEML7700 sensors in the left side of the case as shown us
 ### Step 4. Install the RGB LED
 Install the lightpipe by pushing it in from the outside of the case. The lightpipe is held in place by friction, and should be a tight fit.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-lightpipe.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_lightpipe.jpg" height="200">
 
 Install the LED by setting it into the outline on the inside of the case and using the small bracket and two #2 Self Tapping Screws to hold it in place.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-LED.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_LED.jpg" height="200">
 
 ### Step 5. Install the display
 Set the display onto the window as shown. You will need to install the display at an angle from the left side to clear the back mounting features. The display should sit flat against the window.
@@ -52,12 +52,12 @@ Screw the Powerboost to the midframe using two #2-56 screws. The powerboost PCB 
 ### Step 9. Install the power entry PCB
 Screw the power entry PCB to the frame using two #2 Self Tapping Screws. The USB type C port will be a tight fit into the cutout on the case.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-pwr-entry.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_pwr_entry.jpg" height="200">
 
 ### Step 10. Install the power switch
 Attach the power switch using two #2 FHMS and nuts.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-pwr-switch-inside.JPG" height="200">  <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-pwr-switch-outside.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_pwr_switch_inside.jpg" height="200">  <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_pwr_switch_outside.jpg" height="200">
 
 ### Step 11. Install the PDU.
 Arrange the three connectors roughly as shown.
@@ -95,6 +95,6 @@ With the battery plugged in, set the back of the case onto the front and secure 
 ### Step 14. Flip the case over and plug in a power cable.
 Flip the device over and plug in a USB type C cable connected to a 5V power supply.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-assembled.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_done.jpg" height="200">
 
 The battery will start charging (if needed) as soon as the cable is plugged in, regardless of the position of the power switch. If the device is off, you can switch it on using the power switch at this point.
