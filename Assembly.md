@@ -1,4 +1,3 @@
-## Assembly
 Once you have the various parts wired together, you are ready to do the final assembly.
 
 ### Step 1. Prepare Raspberry Pi
