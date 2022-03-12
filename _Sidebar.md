@@ -6,7 +6,7 @@
   * [[Power Distribution PCB|Power Distribution PCB]]
   * [[Power Entry PCB|Power Entry PCB]]
   * [[Window|Window]]
-  * [[Wiring and Assembly|Wiring and Assembly]]
+  * [[Wiring|Wiring]]
   * [[Assembly|Assembly]]
 * Software Installation
   * [[RPi Setup and Dependencies|RPi Setup and Dependencies]]
