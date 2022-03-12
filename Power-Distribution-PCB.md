@@ -1,5 +1,5 @@
 The Power Distribution (PDU) PCB provides an interface between the Raspberry Pi and the various sensors and power supply of the clock. It handles level translation and filtering so that the signals are at the right levels and the power supply remains stable. The PDU has connectors for the power entry and the I2C outputs. The neopixel and large capacitor are soldered directly to the board. The PCB has a female connector that attaches to the Raspberry Pi GPIO header.
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU Installed.JPG" height="300">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/PCBs/PDU/PDU_PCB_location.jpg" height="300">
 
 ## Schematic:
 
