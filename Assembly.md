@@ -17,7 +17,7 @@ Make sure the window sits flat on the lip of the case. If it is too large, shave
 ### Step 3. Install the sensors
 Install the BME280 and VEML7700 sensors in the left side of the case as shown using three #2 Self Tapping Screws.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-sensors.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_sensors.jpg" height="200">
 
 ### Step 4. Install the RGB LED
 Install the lightpipe by pushing it in from the outside of the case. The lightpipe is held in place by friction, and should be a tight fit.
@@ -31,23 +31,23 @@ Install the LED by setting it into the outline on the inside of the case and usi
 ### Step 5. Install the display
 Set the display onto the window as shown. You will need to install the display at an angle from the left side to clear the back mounting features. The display should sit flat against the window.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-display.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_display.jpg" height="300">
 
 ### Step 6. Install the midframe
 Set the midframe on the display in the orientation shown. Use four #0 SHCS and washers to attach the midframe through the display into the four mounting holes in the front display.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-midframe.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_midframe.jpg" height="300">
 
 ### Step 7. Install the Raspberry Pi onto the midframe
-Screw the Raspberry Pi to the midframe using three M2.5 screws as shown.
+Screw the Raspberry Pi to the midframe using two M2.5 screws and the spacer.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-RPi.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_RPi.jpg" height="200">
 
 ### Step 8. Install the Powerboost onto the midframe
 
-Screw the Powerboost to the midframe using two #2-56 screws as shown.
+Screw the Powerboost to the midframe using two #2-56 screws. The powerboost PCB should sit flat on the midframe. The cutout underneath the PCB should allow the wires to exit on the left as show.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-powerboost.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_powerboost.jpg" height="200">
 
 ### Step 9. Install the power entry PCB
 Screw the power entry PCB to the frame using two #2 Self Tapping Screws. The USB type C port will be a tight fit into the cutout on the case.
@@ -59,23 +59,40 @@ Attach the power switch using two #2 FHMS and nuts.
 
 <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-pwr-switch-inside.JPG" height="200">  <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-pwr-switch-outside.JPG" height="200">
 
-### Step 11. Install the battery into the back.
+### Step 11. Install the PDU.
+Arrange the three connectors roughly as shown.
+
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_PDU_1.jpg" height="200">
+
+Plug the JST PH connector from the PowerBoost into the PDU.
+
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_PDU_2.jpg" height="300">
+
+Turn over the PDU and plug it into the header on the Raspberry Pi. Plug in the two I2C cables from the sensors and display. The cable from the display should be plugged into the port labeled '5V I2C'. The cable from the sensors should be plugged into the port labeled '3.3V I2C'.
+
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_PDU_3.jpg" height="300">
+
+Before continuing:
+* Verify that the female socket and the male pin header are properly aligned when plugging the PDU into the Raspberry Pi. If they are aligned right, the mounting hole on the PDU should line up with the spacer.
+* Ensure the two I2C connectors are plugged into the proper sockets. If you get them backwards you will probably destroy the sensors. 
+
+If everything looks good, use the last M2.5 screw to attach the PDU board to the spacer.
+
+### Step 12. Install the battery into the back.
 Set the battery into the case back and attach the battery cover using three #2 Self Tapping Screws. Make sure the wires are exiting as shown below.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-battery.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_battery.jpg" height="200">
 
-### Step 12. Plug in the battery and secure the back to the front case.
+### Step 13. Plug in the battery and secure the back to the front case.
 Plug the battery into the powerboost. Depending on the battery charge level and the position of the power switch, the powerboost may start providing power and boot the RPi. There should be no harm in this, but I recommend setting the power switch to keep the system off until after this step.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/inside-assembled.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_battery_plug.jpg" height="300">
 
-With the batter plugged in, set the back of the case onto the front and secure with four #4 FHMS.
+With the battery plugged in, set the back of the case onto the front and secure with four #4 FHMS.
 
-<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-case-back.JPG" height="200">
+<img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/assembly_case_back.jpg" height="200">
 
-Note that in the above picture, I am using the wrong screws to secure the back to the front of the case. I did not have the right screws when I took that picture.
-
-### Step 13. Flip the case over and plug in a power cable.
+### Step 14. Flip the case over and plug in a power cable.
 Flip the device over and plug in a USB type C cable connected to a 5V power supply.
 
 <img src="https://github.com/ilikecake/Wall-Clock-V2/blob/main/assets/install-assembled.JPG" height="200">
